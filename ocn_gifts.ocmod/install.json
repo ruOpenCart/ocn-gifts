@@ -1,0 +1,26 @@
+{
+  "name": "OCN: Order gifts",
+  "description": "Подарок за сумму покупки в корзине.",
+  "code": "ocn_gifts",
+  "version": "1.0.0-beta.1",
+  "author": "OCN",
+  "link": "https://github.com/ruOpenCart/ocn-gifts",
+  "compatibility": {
+    "opencart_min": "4.1.0.4",
+    "opencart_tested": [
+      "4.1.0.4"
+    ],
+    "php_min": "8.1"
+  },
+  "ocn": {
+    "notice": {
+      "ru-ru": "Ошибка в пороге подарка может привести к продаже товара бесплатно.",
+      "en-gb": "An incorrect threshold may give away products for free."
+    },
+    "menu": {
+      "route": "extension/ocn_gifts/total/ocn_gifts",
+      "icon": "fa-solid fa-gift",
+      "sort_order": 68
+    }
+  }
+}
